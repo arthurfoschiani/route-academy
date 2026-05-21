@@ -72,7 +72,7 @@ const MOCK_COURSES: Course[] = [
     id: 'angular-signals',
     slug: 'angular-signals',
     title: 'Angular Signals: Nova Era da Reatividade',
-    description: 'Signals, computed e effects — a revolução do Angular 17+.',
+    description: 'Signals, computed e effects, a revolução do Angular 17+.',
     longDescription: 'Os Signals chegaram para transformar a forma como gerenciamos estado no Angular. Neste curso você aprenderá tudo sobre a nova API de reatividade e como migrar sua aplicação.',
     instructor: 'Fernanda Lima',
     instructorAvatar: 'https://api.dicebear.com/9.x/avataaars/svg?seed=Fernanda',

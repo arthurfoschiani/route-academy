@@ -68,7 +68,7 @@ import { Course } from '../../../shared/models/course.model';
 
             <div class="routing-box">
               <div class="box-title">🧭 Rota com Resolver</div>
-              <p>Esta página usa <code>courseResolver</code> — o curso é buscado <strong>antes</strong> da navegação completar. Se o slug não existir, você é redirecionado para <code>/404</code>.</p>
+              <p>Esta página usa <code>courseResolver</code>, o curso é buscado <strong>antes</strong> da navegação completar. Se o slug não existir, você é redirecionado para <code>/404</code>.</p>
               <p style="margin-top: 8px">O <code>slug</code> também está disponível como <code>&#64;Input()</code> via <code>withComponentInputBinding()</code>:</p>
               <pre>&#64;Input() slug = '';  // injetado pelo router</pre>
               <p style="margin-top: 8px; color: var(--success)">Slug atual: <strong>{{ slug }}</strong></p>

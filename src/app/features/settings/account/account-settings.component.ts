@@ -16,7 +16,7 @@ import { Component } from '@angular/core';
         <input value="arthur@academy.dev" readonly />
       </div>
       <div class="route-note">
-        <strong>Rota:</strong> <code>/settings/account</code> — rota filha carregada com <code>loadComponent</code>
+        <strong>Rota:</strong> <code>/settings/account</code>, rota filha carregada com <code>loadComponent</code>
       </div>
     </div>
   `,

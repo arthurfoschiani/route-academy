@@ -22,7 +22,7 @@ import { Component } from '@angular/core';
         </div>
       </div>
       <div class="route-note">
-        <strong>Rota:</strong> <code>/settings/appearance</code> — cada aba é um <code>loadComponent</code> lazy
+        <strong>Rota:</strong> <code>/settings/appearance</code>, cada aba é um <code>loadComponent</code> lazy
       </div>
     </div>
   `,

@@ -225,7 +225,7 @@ export class HomeComponent {
   concepts: ConceptCard[] = [
     { icon: '🛡️', title: 'Guards Funcionais', description: 'authGuard, adminGuard e canDeactivate protegendo suas rotas com a API funcional do Angular 15+.', route: '/dashboard', tag: 'Guards' },
     { icon: '⚡', title: 'Lazy Loading', description: 'Cursos e Admin carregados sob demanda com loadComponent e loadChildren.', route: '/courses', tag: 'Performance' },
-    { icon: '🗺️', title: 'Resolvers', description: 'Dados carregados antes da navegação usando ResolveFn — sem loading states no componente.', route: '/courses/routing-fundamentals', tag: 'Resolvers' },
+    { icon: '🗺️', title: 'Resolvers', description: 'Dados carregados antes da navegação usando ResolveFn, sem loading states no componente.', route: '/courses/routing-fundamentals', tag: 'Resolvers' },
     { icon: '🍞', title: 'Breadcrumbs Dinâmicos', description: 'Trilha de navegação construída automaticamente a partir dos dados da rota.', route: '/courses', tag: 'UX' },
     { icon: '🔤', title: 'Title Strategy', description: 'Títulos de página automáticos via TitleStrategy customizada.', route: '/courses', tag: 'SEO' },
     { icon: '📦', title: 'Preloading Strategy', description: 'SelectivePreloadStrategy carrega módulos importantes em background após o boot.', route: '/admin', tag: 'Strategy' },

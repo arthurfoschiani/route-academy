@@ -11,7 +11,7 @@ import { Component } from '@angular/core';
       </div>
 
       <div class="lazy-badge">
-        ⚡ Carregado via <code>loadComponent</code> — só baixa este chunk quando você navega para cá.
+        ⚡ Carregado via <code>loadComponent</code>, só baixa este chunk quando você navega para cá.
       </div>
 
       <div class="grid grid-2">

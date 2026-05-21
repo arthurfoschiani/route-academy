@@ -11,7 +11,7 @@ import { RouterLink } from '@angular/router';
       <h1>Página não encontrada</h1>
       <p>A rota que você tentou acessar não existe ou foi movida.</p>
       <div class="hint">
-        <code>Route not matched — wildcard (**) caught this URL</code>
+        <code>Route not matched, wildcard (**) caught this URL</code>
       </div>
       <a routerLink="/home" class="btn btn-primary">Voltar ao início</a>
     </div>

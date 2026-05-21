@@ -13,7 +13,7 @@ export class AppTitleStrategy extends TitleStrategy {
     if (routeTitle) {
       this.title.setTitle(`${routeTitle} | RouteAcademy`);
     } else {
-      this.title.setTitle('RouteAcademy — Angular Routing Mastery');
+      this.title.setTitle('RouteAcademy, Angular Routing Mastery');
     }
   }
 }

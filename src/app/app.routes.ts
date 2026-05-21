@@ -21,7 +21,7 @@ export const routes: Routes = [
     data: { breadcrumb: 'Home' },
   },
 
-  // Autenticação — se já logado, authGuard redireciona internamente
+  // Autenticação · se já logado, authGuard redireciona internamente
   {
     path: 'login',
     loadComponent: () =>
@@ -39,7 +39,7 @@ export const routes: Routes = [
     data: { breadcrumb: 'Dashboard' },
   },
 
-  // Catálogo de cursos — lazy, com preloading
+  // Catálogo de cursos · lazy, com preloading
   {
     path: 'courses',
     loadChildren: () =>
@@ -104,7 +104,7 @@ export const routes: Routes = [
     ],
   },
 
-  // Admin — lazy + duplo guard (login + role admin)
+  // Admin · lazy + duplo guard (login + role admin)
   {
     path: 'admin',
     loadChildren: () =>
@@ -112,7 +112,7 @@ export const routes: Routes = [
     canActivate: [authGuard, adminGuard],
   },
 
-  // 404 — wildcard (deve ser sempre a última rota!)
+  // 404 · wildcard (deve ser sempre a última rota!)
   {
     path: '404',
     loadComponent: () =>

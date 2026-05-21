@@ -17,7 +17,7 @@ import { Component } from '@angular/core';
       </div>
       <button class="btn btn-primary btn-sm">Alterar senha</button>
       <div class="route-note">
-        <strong>Rota:</strong> <code>/settings/security</code> — rota filha com redirect padrão para <code>account</code>
+        <strong>Rota:</strong> <code>/settings/security</code>, rota filha com redirect padrão para <code>account</code>
       </div>
     </div>
   `,

@@ -33,7 +33,7 @@ import { User } from '../../shared/models/user.model';
 
             <div class="resolver-info">
               <div class="info-label">Como este dado chegou aqui</div>
-              <p>Via <code>profileResolver</code> — os dados do usuário foram resolvidos <strong>antes</strong> da navegação completar.</p>
+              <p>Via <code>profileResolver</code>, os dados do usuário foram resolvidos <strong>antes</strong> da navegação completar.</p>
               <pre>{{ resolverData }}</pre>
             </div>
           </div>
@@ -58,7 +58,7 @@ import { User } from '../../shared/models/user.model';
 
             @if (dirty()) {
               <div class="unsaved-banner">
-                ⚠️ Você tem alterações não salvas — tente sair desta página para ver o <code>unsavedChangesGuard</code> em ação.
+                ⚠️ Você tem alterações não salvas, tente sair desta página para ver o <code>unsavedChangesGuard</code> em ação.
               </div>
             }
 

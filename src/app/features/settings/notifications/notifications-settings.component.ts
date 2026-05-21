@@ -19,7 +19,7 @@ import { Component, signal } from '@angular/core';
         </div>
       }
       <div class="route-note">
-        <strong>Rota:</strong> <code>/settings/notifications</code> — rota filha lazy com <code>loadComponent</code>
+        <strong>Rota:</strong> <code>/settings/notifications</code>, rota filha lazy com <code>loadComponent</code>
       </div>
     </div>
   `,
